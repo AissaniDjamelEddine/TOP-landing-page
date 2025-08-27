@@ -81,3 +81,28 @@
     width: 150px;
 }
 
+.quote {
+    background-color: #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 25px;
+    gap: 10px;
+}
+
+.hd{
+    width: 420px;
+}
+
+.quote .text{
+    color: #1f2937;
+    width: 420px;
+}
+
+.author {
+    font-weight: bold;
+}
+
+
