@@ -54,3 +54,30 @@
     border-radius: 10px;
     border-style: none;
 }
+
+.info {
+    background-color: #f9faf8;
+    color: black;
+    padding: 16px;
+    text-align: center;
+}
+
+.info .title {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+    margin-bottom: 32px;
+}
+
+.images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.images .img p {
+    width: 150px;
+}
+
