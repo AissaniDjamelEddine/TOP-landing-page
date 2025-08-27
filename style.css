@@ -1,0 +1,26 @@
+* {
+    margin: 0px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #1f2937;
+    color: #f9faf8;
+    font-family: roboto, sans-serif;
+    font-size: 24px;
+    padding: 16px;
+}
+.links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.links li {
+    list-style: none;
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
