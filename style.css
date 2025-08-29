@@ -31,8 +31,8 @@
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;  
-    gap: 16px;
-    padding: 16px;
+    gap: 70px;
+    padding: 80px;
 }
 
 .title {
@@ -58,7 +58,7 @@
 .info {
     background-color: #f9faf8;
     color: black;
-    padding: 16px;
+    padding: 80px;
     text-align: center;
 }
 
@@ -81,6 +81,12 @@
     width: 150px;
 }
 
+.images img {
+    border: 5px solid #3882f6;
+    border-radius: 10px;
+    margin-bottom: 5px;
+}
+
 .quote {
     background-color: #e5e7eb;
     display: flex;
@@ -88,7 +94,7 @@
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    padding: 25px;
+    padding: 80px;
     gap: 10px;
 }
 
@@ -106,3 +112,46 @@
 }
 
 
+.sign {
+    background-color: #ffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px;
+}
+
+.blue {
+    background-color: #3882f6;
+    color: #f9faf8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 40px;
+    border-radius: 10px;
+    gap: 60px;
+    width: 600px;
+}
+
+.blue button {
+    background-color: #3882f6;
+    width: 100px;
+    color: white;
+    border-color: white;
+    border-style: double;
+    border-radius: 5px;
+    padding: 7px;
+}
+
+.footer {
+    background-color: #1f2937;
+    color: #e5e7eb;
+    text-align: center;
+    padding: 30px;
+
+}
+
+.hd .text, 
+.hd .title {
+    margin-bottom: 10px;
+}
